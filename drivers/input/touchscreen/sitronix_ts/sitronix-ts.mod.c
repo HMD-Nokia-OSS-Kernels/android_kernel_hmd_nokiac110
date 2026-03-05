@@ -1,0 +1,128 @@
+#include <linux/module.h>
+#include <linux/vermagic.h>
+#include <linux/compiler.h>
+
+MODULE_INFO(vermagic, VERMAGIC_STRING);
+
+struct module __this_module
+__attribute__((section(".gnu.linkonce.this_module"))) = {
+	.name = KBUILD_MODNAME,
+	.init = init_module,
+#ifdef CONFIG_MODULE_UNLOAD
+	.exit = cleanup_module,
+#endif
+	.arch = MODULE_ARCH_INIT,
+};
+
+MODULE_INFO(intree, "Y");
+
+static const struct modversion_info ____versions[]
+__used
+__attribute__((section("__versions"))) = {
+	{ 0x36a4e656, __VMLINUX_SYMBOL_STR(module_layout) },
+	{ 0x6bc3fbc0, __VMLINUX_SYMBOL_STR(__unregister_chrdev) },
+	{ 0xf0567051, __VMLINUX_SYMBOL_STR(kobject_put) },
+	{ 0x3ce4ca6f, __VMLINUX_SYMBOL_STR(disable_irq) },
+	{ 0x59b757, __VMLINUX_SYMBOL_STR(cdev_del) },
+	{ 0x1d2252e0, __VMLINUX_SYMBOL_STR(kmalloc_caches) },
+	{ 0x12da5bb2, __VMLINUX_SYMBOL_STR(__kmalloc) },
+	{ 0x7a9c9e30, __VMLINUX_SYMBOL_STR(cdev_init) },
+	{ 0xf9a482f9, __VMLINUX_SYMBOL_STR(msleep) },
+	{ 0xfbc74f64, __VMLINUX_SYMBOL_STR(__copy_from_user) },
+	{ 0x9212f53c, __VMLINUX_SYMBOL_STR(mutex_destroy) },
+	{ 0x67c2fa54, __VMLINUX_SYMBOL_STR(__copy_to_user) },
+	{ 0x2e5810c6, __VMLINUX_SYMBOL_STR(__aeabi_unwind_cpp_pr1) },
+	{ 0x97255bdf, __VMLINUX_SYMBOL_STR(strlen) },
+	{ 0x80d68d3e, __VMLINUX_SYMBOL_STR(fb_register_client) },
+	{ 0x4c114d55, __VMLINUX_SYMBOL_STR(dev_set_drvdata) },
+	{ 0x43a53735, __VMLINUX_SYMBOL_STR(__alloc_workqueue_key) },
+	{ 0xcc7e73c4, __VMLINUX_SYMBOL_STR(i2c_del_driver) },
+	{ 0xc8b57c27, __VMLINUX_SYMBOL_STR(autoremove_wake_function) },
+	{ 0xe8738c2d, __VMLINUX_SYMBOL_STR(i2c_transfer) },
+	{ 0x4205ad24, __VMLINUX_SYMBOL_STR(cancel_work_sync) },
+	{ 0x2e41f5e9, __VMLINUX_SYMBOL_STR(remove_proc_entry) },
+	{ 0x59ab656c, __VMLINUX_SYMBOL_STR(device_destroy) },
+	{ 0xdac11bae, __VMLINUX_SYMBOL_STR(of_property_read_u32_array) },
+	{ 0x432fd7f6, __VMLINUX_SYMBOL_STR(__gpio_set_value) },
+	{ 0xa2d5ae62, __VMLINUX_SYMBOL_STR(filp_close) },
+	{ 0xc19b4ca0, __VMLINUX_SYMBOL_STR(mutex_unlock) },
+	{ 0x7485e15e, __VMLINUX_SYMBOL_STR(unregister_chrdev_region) },
+	{ 0x8552bb1c, __VMLINUX_SYMBOL_STR(spi_setup) },
+	{ 0x55051042, __VMLINUX_SYMBOL_STR(sysfs_remove_group) },
+	{ 0x4b205c93, __VMLINUX_SYMBOL_STR(kthread_create_on_node) },
+	{ 0x343a1a8, __VMLINUX_SYMBOL_STR(__list_add) },
+	{ 0xe2d5255a, __VMLINUX_SYMBOL_STR(strcmp) },
+	{ 0x49fd477d, __VMLINUX_SYMBOL_STR(kobject_create_and_add) },
+	{ 0x41cae47d, __VMLINUX_SYMBOL_STR(input_set_abs_params) },
+	{ 0xce2840e7, __VMLINUX_SYMBOL_STR(irq_set_irq_wake) },
+	{ 0x87ed3c46, __VMLINUX_SYMBOL_STR(input_event) },
+	{ 0x536ff674, __VMLINUX_SYMBOL_STR(__init_waitqueue_head) },
+	{ 0xfa2a45e, __VMLINUX_SYMBOL_STR(__memzero) },
+	{ 0x5f754e5a, __VMLINUX_SYMBOL_STR(memset) },
+	{ 0x92685044, __VMLINUX_SYMBOL_STR(proc_mkdir) },
+	{ 0x249b9fe3, __VMLINUX_SYMBOL_STR(__mutex_init) },
+	{ 0x27e1a049, __VMLINUX_SYMBOL_STR(printk) },
+	{ 0xc62a0975, __VMLINUX_SYMBOL_STR(kthread_stop) },
+	{ 0x1af5fd25, __VMLINUX_SYMBOL_STR(sysfs_create_group) },
+	{ 0x43632d7d, __VMLINUX_SYMBOL_STR(of_find_property) },
+	{ 0xd2c397fc, __VMLINUX_SYMBOL_STR(driver_unregister) },
+	{ 0x73e20c1c, __VMLINUX_SYMBOL_STR(strlcpy) },
+	{ 0x8f3d69bc, __VMLINUX_SYMBOL_STR(input_set_capability) },
+	{ 0x8afa7736, __VMLINUX_SYMBOL_STR(mutex_lock) },
+	{ 0x8c03d20c, __VMLINUX_SYMBOL_STR(destroy_workqueue) },
+	{ 0x61da087b, __VMLINUX_SYMBOL_STR(device_create) },
+	{ 0xcd8aa507, __VMLINUX_SYMBOL_STR(input_mt_init_slots) },
+	{ 0xa3dee033, __VMLINUX_SYMBOL_STR(platform_device_unregister) },
+	{ 0xd6b8e852, __VMLINUX_SYMBOL_STR(request_threaded_irq) },
+	{ 0xc6267cd3, __VMLINUX_SYMBOL_STR(platform_driver_register) },
+	{ 0xf09de776, __VMLINUX_SYMBOL_STR(get_random_int) },
+	{ 0x957f47d8, __VMLINUX_SYMBOL_STR(spi_sync) },
+	{ 0xbf376992, __VMLINUX_SYMBOL_STR(i2c_register_driver) },
+	{ 0xca4b4c58, __VMLINUX_SYMBOL_STR(cdev_add) },
+	{ 0x11f447ce, __VMLINUX_SYMBOL_STR(__gpio_to_irq) },
+	{ 0xa9da264f, __VMLINUX_SYMBOL_STR(platform_device_register) },
+	{ 0xf0fdf6cb, __VMLINUX_SYMBOL_STR(__stack_chk_fail) },
+	{ 0x25ca8ae6, __VMLINUX_SYMBOL_STR(input_register_device) },
+	{ 0xd62c833f, __VMLINUX_SYMBOL_STR(schedule_timeout) },
+	{ 0x996bdb64, __VMLINUX_SYMBOL_STR(_kstrtoul) },
+	{ 0x789a4257, __VMLINUX_SYMBOL_STR(input_free_device) },
+	{ 0xb678366f, __VMLINUX_SYMBOL_STR(int_sqrt) },
+	{ 0x3757c9b, __VMLINUX_SYMBOL_STR(of_get_named_gpio_flags) },
+	{ 0x970a979b, __VMLINUX_SYMBOL_STR(wake_up_process) },
+	{ 0x1e440ff3, __VMLINUX_SYMBOL_STR(kmem_cache_alloc_trace) },
+	{ 0xa5a2fc3, __VMLINUX_SYMBOL_STR(__wake_up) },
+	{ 0xb3f7646e, __VMLINUX_SYMBOL_STR(kthread_should_stop) },
+	{ 0x108fe332, __VMLINUX_SYMBOL_STR(proc_create_data) },
+	{ 0xfcec0987, __VMLINUX_SYMBOL_STR(enable_irq) },
+	{ 0x37a0cba, __VMLINUX_SYMBOL_STR(kfree) },
+	{ 0x9d669763, __VMLINUX_SYMBOL_STR(memcpy) },
+	{ 0x5aad1649, __VMLINUX_SYMBOL_STR(input_unregister_device) },
+	{ 0x38ee1586, __VMLINUX_SYMBOL_STR(prepare_to_wait) },
+	{ 0xbdc4d15, __VMLINUX_SYMBOL_STR(input_mt_report_slot_state) },
+	{ 0xca14db95, __VMLINUX_SYMBOL_STR(class_destroy) },
+	{ 0x5c3fe11a, __VMLINUX_SYMBOL_STR(request_firmware) },
+	{ 0x73ec879a, __VMLINUX_SYMBOL_STR(finish_wait) },
+	{ 0xb12cbacb, __VMLINUX_SYMBOL_STR(fb_unregister_client) },
+	{ 0xefd6cf06, __VMLINUX_SYMBOL_STR(__aeabi_unwind_cpp_pr0) },
+	{ 0x8f678b07, __VMLINUX_SYMBOL_STR(__stack_chk_guard) },
+	{ 0x676bbc0f, __VMLINUX_SYMBOL_STR(_set_bit) },
+	{ 0xb2d48a2e, __VMLINUX_SYMBOL_STR(queue_work_on) },
+	{ 0xb81960ca, __VMLINUX_SYMBOL_STR(snprintf) },
+	{ 0xeb3d6443, __VMLINUX_SYMBOL_STR(platform_driver_unregister) },
+	{ 0xcd76e8d4, __VMLINUX_SYMBOL_STR(spi_register_driver) },
+	{ 0xe7291f62, __VMLINUX_SYMBOL_STR(__class_create) },
+	{ 0x4ae0a289, __VMLINUX_SYMBOL_STR(dev_get_drvdata) },
+	{ 0x7d3ce41e, __VMLINUX_SYMBOL_STR(release_firmware) },
+	{ 0x29537c9e, __VMLINUX_SYMBOL_STR(alloc_chrdev_region) },
+	{ 0xc8c96df1, __VMLINUX_SYMBOL_STR(vfs_write) },
+	{ 0xf20dabd8, __VMLINUX_SYMBOL_STR(free_irq) },
+	{ 0xe914e41e, __VMLINUX_SYMBOL_STR(strcpy) },
+	{ 0xb0e85a46, __VMLINUX_SYMBOL_STR(filp_open) },
+	{ 0x58cdbc96, __VMLINUX_SYMBOL_STR(input_allocate_device) },
+};
+
+static const char __module_depends[]
+__used
+__attribute__((section(".modinfo"))) =
+"depends=";
+

@@ -1,0 +1,63 @@
+/*
+ * Copyright (c) 2019 MediaTek Inc.
+ *
+ * This program is free software; you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License version 2 as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ */
+/* TOUCH start */
+
+&spi3 {
+    status = "ok";
+    vendor_touch@0 {
+    	status = "ok";
+        compatible = "sitronix_ts","focaltech_fts";
+        reg = <0>;
+        interrupt-parent = <&pio>;
+        spi-max-frequency = <10000000>;       
+        interrupts = <0 IRQ_TYPE_LEVEL_LOW>;
+        focaltech,reset-gpio = <&pio 174 0x0>; 
+        focaltech,irq-gpio = <&pio 0 0x0>;	
+        focaltech,max-touch-number = <10>;			
+        focaltech,display-coords =  <0 0 720 1560>;
+	rst-gpio = <&pio 174 0x0>; 
+	irq-gpio = <&pio 0 0x0>;
+	spi-cpol = <0x1>;
+	spi-cpha = <0x1>;
+    };
+
+};
+/*
+&spi3 {
+status = "okay";
+#address-cells = <1>;
+#size-cells = <0>;
+fts_touch@0{
+        compatible = "focaltech_fts";
+        reg = <0>;
+        interrupt-parent = <&pio>;
+        spi-max-frequency = <10000000>;       
+        interrupts = <0 IRQ_TYPE_LEVEL_LOW>;
+        focaltech,reset-gpio = <&pio 174 0x0>; 
+        focaltech,irq-gpio = <&pio 0 0x0>;	
+        focaltech,max-touch-number = <10>;			
+        focaltech,display-coords =  <0 0 720 1560>;
+
+};
+st_touch@1{
+        compatible = "sitronix_ts";
+        reg = <1>;
+        spi-max-frequency = <10000000>; 
+	rst-gpio = <&pio 174 0x0>; 
+	irq-gpio = <&pio 0 0x0>;
+	spi-cpol = <0x1>;
+	spi-cpha = <0x1>;
+};
+};*/
+
+

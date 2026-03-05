@@ -1,0 +1,9 @@
+menu "T CONFIG"
+
+# product info.
+config T_PRODUCT_INFO
+    bool "T_PRODUCT_INFO"
+    default y
+
+endmenu
+

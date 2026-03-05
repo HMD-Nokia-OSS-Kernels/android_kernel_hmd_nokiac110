@@ -1,0 +1,1 @@
+obj-$(CONFIG_FINGERPRINT_ELAN) += elan_688ra/
